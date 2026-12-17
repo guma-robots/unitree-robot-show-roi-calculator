@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unitree-robot-show-roi-calculator"
+version = "1.0.0"
+description = "Zero-dependency event & rental fleet ROI calculator comparing new vs 48-pt verified pre-owned Unitree G1, R1 & Go2 deployments."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "GUMA Robots Engineering", email = "opensource@lllrobots.com"},
+]
+keywords = [
+  "unitree",
+  "unitree-g1",
+  "unitree-go2",
+  "unitree-r1",
+  "robot-rental",
+  "roi-calculator",
+  "tco",
+  "choreography",
+  "robotics",
+  "cli",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+dependencies = []
+
+[project.scripts]
+unitree-show-roi = "unitree_show_roi.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/guma-robots/unitree-robot-show-roi-calculator"
+Documentation = "https://guma-robots.github.io/unitree-robot-show-roi-calculator/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
